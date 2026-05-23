@@ -21,21 +21,21 @@ export const metadata: Metadata = {
   metadataBase: new URL(productionUrl),
   title: "Desfile Manifesto Amazonense",
   description:
-    "Desfile aberto em Manaus, dia 26 de abril, na Faixa Liberada da Av. Getúlio Vargas — dentro da Semana Fashion Revolution. Aprovado em edital do Ministério da Cultura, segue para a 6ª Teia de Cultura Nacional, em Aracruz (ES), entre 19 e 24 de maio.",
+    "Hoje em Aracruz (ES), no Palco Beija Flor às 16h30: o Desfile Manifesto Amazonense na 6ª Teia Nacional — moda autoral amazonense que estreou em Manaus, na Semana Fashion Revolution.",
   keywords: [
     "desfile",
     "moda autoral",
     "moda amazonense",
     "Manaus",
     "Fashion Revolution",
-    "Teia de Cultura",
+    "Teia Nacional",
     "moda indígena",
     "afro",
   ],
   openGraph: {
     title: "Desfile Manifesto Amazonense",
     description:
-      "Hoje em Aracruz (ES): o Desfile Manifesto Amazonense sobe ao Palco Beija Flor, às 16h30, na 6ª Teia de Cultura Nacional.",
+      "Hoje em Aracruz (ES): o Desfile Manifesto Amazonense sobe ao Palco Beija Flor, às 16h30, na 6ª Teia Nacional.",
     type: "website",
     locale: "pt_BR",
   },
