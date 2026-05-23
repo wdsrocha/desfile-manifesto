@@ -35,7 +35,7 @@ export const metadata: Metadata = {
   openGraph: {
     title: "Desfile Manifesto Amazonense",
     description:
-      "26 de abril, na Faixa Liberada da Av. Getúlio Vargas, dentro da Semana Fashion Revolution.",
+      "Hoje em Aracruz (ES): o Desfile Manifesto Amazonense sobe ao Palco Beija Flor, às 16h30, na 6ª Teia de Cultura Nacional.",
     type: "website",
     locale: "pt_BR",
   },
