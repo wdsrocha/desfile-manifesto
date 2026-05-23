@@ -8,6 +8,7 @@ import {
   executiveProducerQuery,
 } from "@/sanity/queries/people";
 import { Hero } from "@/components/Hero";
+import { EventDayCallout } from "@/components/EventDayCallout";
 import { LooksSection } from "@/components/LooksSection";
 import { AboutSection } from "@/components/AboutSection";
 import { BrandsSection } from "@/components/BrandsSection";
@@ -38,6 +39,7 @@ export default async function Home() {
     <>
       <main>
         <Hero event={event} />
+        <EventDayCallout />
         <LooksSection looks={looks} />
         <AboutSection
           event={event}
