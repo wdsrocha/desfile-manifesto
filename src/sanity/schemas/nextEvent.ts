@@ -11,7 +11,7 @@ export const nextEvent = defineType({
       name: 'edition',
       title: 'Edição',
       type: 'string',
-      description: 'Ex.: "6ª Teia de Cultura Nacional".',
+      description: 'Ex.: "6ª Teia Nacional".',
     }),
     defineField({
       name: 'date',
