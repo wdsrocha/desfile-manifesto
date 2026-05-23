@@ -47,7 +47,10 @@ export function LooksSection({ looks }: LooksSectionProps) {
       className="bg-cream text-ink py-24 sm:py-28 md:py-32"
     >
       <div className="mx-auto max-w-6xl px-5 sm:px-8">
-        <SectionHeader title="Looks da passarela" />
+        <SectionHeader
+          eyebrow="Edição Manaus · 26 de abril"
+          title="Looks na passarela"
+        />
 
         {looks.length === 0 ? (
           <div className="mt-10 sm:mt-14 max-w-md text-ink/70 text-sm sm:text-base flex flex-col gap-3 leading-relaxed">
