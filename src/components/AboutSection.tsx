@@ -25,6 +25,9 @@ export function AboutSection({
     ? urlForImage(executiveProducer.image).width(160).height(160).url()
     : null;
   const producerLqip = executiveProducer?.image?.lqip ?? undefined;
+  const hasNextEvent = Boolean(
+    nextEvent?.edition || nextEvent?.date || nextEvent?.location,
+  );
 
   return (
     <section
@@ -72,23 +75,23 @@ export function AboutSection({
             )}
           </dl>
 
-          {nextEvent && (
+          {hasNextEvent && (
             <div className="mt-10 pt-8 border-t border-ink/10">
               <span className="editorial-eyebrow">Próximo desfile</span>
               <dl className="mt-4 grid grid-cols-2 sm:grid-cols-3 gap-x-6 gap-y-6 text-sm">
-                {nextEvent.edition && (
+                {nextEvent?.edition && (
                   <div>
                     <dt className="editorial-eyebrow mb-1">Edição</dt>
                     <dd>{nextEvent.edition}</dd>
                   </div>
                 )}
-                {nextEvent.date && (
+                {nextEvent?.date && (
                   <div>
                     <dt className="editorial-eyebrow mb-1">Data</dt>
                     <dd>{nextEvent.date}</dd>
                   </div>
                 )}
-                {nextEvent.location && (
+                {nextEvent?.location && (
                   <div>
                     <dt className="editorial-eyebrow mb-1">Local</dt>
                     <dd>{nextEvent.location}</dd>
