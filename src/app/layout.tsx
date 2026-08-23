@@ -21,7 +21,7 @@ export const metadata: Metadata = {
   metadataBase: new URL(productionUrl),
   title: "Desfile Manifesto Amazonense",
   description:
-    "Hoje em Aracruz (ES), no Palco Beija Flor às 16h30: o Desfile Manifesto Amazonense na 6ª Teia Nacional — moda autoral amazonense que estreou em Manaus, na Semana Fashion Revolution.",
+    "Hoje em Manaus, no Amazonas Shopping: o Desfile Manifesto Amazonense no lançamento da Expo Favela Amazonas 2026, realização da CUFA — moda autoral amazonense.",
   keywords: [
     "desfile",
     "moda autoral",
@@ -29,13 +29,15 @@ export const metadata: Metadata = {
     "Manaus",
     "Fashion Revolution",
     "Teia Nacional",
+    "Expo Favela",
+    "CUFA",
     "moda indígena",
     "afro",
   ],
   openGraph: {
     title: "Desfile Manifesto Amazonense",
     description:
-      "Hoje em Aracruz (ES): o Desfile Manifesto Amazonense sobe ao Palco Beija Flor, às 16h30, na 6ª Teia Nacional.",
+      "Hoje em Manaus: o Desfile Manifesto Amazonense no Amazonas Shopping, no lançamento da Expo Favela Amazonas 2026.",
     type: "website",
     locale: "pt_BR",
   },
