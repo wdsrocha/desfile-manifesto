@@ -1,3 +1,5 @@
+import { instagramUrl } from "@/lib/instagram";
+
 export function EventDayCallout() {
   return (
     <section
@@ -17,6 +19,20 @@ export function EventDayCallout() {
 
           <p className="max-w-xl text-cream/75 text-sm sm:text-base leading-relaxed">
             Realização da CUFA.
+          </p>
+
+          <p className="max-w-xl text-cream/75 text-sm sm:text-base leading-relaxed">
+            As fotos deste desfile entram no site em breve. Enquanto isso,
+            acompanhe{" "}
+            <a
+              href={instagramUrl("@gliciacauper")}
+              target="_blank"
+              rel="noreferrer noopener"
+              className="text-cream underline underline-offset-2 decoration-cream/40 hover:decoration-cream transition-colors"
+            >
+              @gliciacauper
+            </a>
+            .
           </p>
 
           <p className="max-w-xl text-cream/75 text-sm sm:text-base leading-relaxed">
